@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Channel Atlas",
+    "slug": "channel-atlas",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.channelatlas.app"
+    },
+    "android": {
+      "package": "com.channelatlas.app",
+      "versionCode": 1,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "web": {
+      "name": "Channel Atlas",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store"
+    ],
+    "icon": "./assets/channel-atlas-icon.png"
+  }
+}

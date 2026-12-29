@@ -1,0 +1,44 @@
+[
+  {
+    "file": "app-icon-512.png",
+    "width": 512,
+    "height": 512,
+    "channels": 4,
+    "bytes": 192773
+  },
+  {
+    "file": "app-icon-1024.png",
+    "width": 1024,
+    "height": 1024,
+    "channels": 4,
+    "bytes": 865456
+  },
+  {
+    "file": "feature-graphic-1024x500.png",
+    "width": 1024,
+    "height": 500,
+    "channels": 3,
+    "bytes": 509971
+  },
+  {
+    "file": "phone-screenshots/01-explore-1080x1920.png",
+    "width": 1080,
+    "height": 1920,
+    "channels": 3,
+    "bytes": 330801
+  },
+  {
+    "file": "phone-screenshots/02-discover-1080x1920.png",
+    "width": 1080,
+    "height": 1920,
+    "channels": 3,
+    "bytes": 343955
+  },
+  {
+    "file": "phone-screenshots/03-organize-1080x1920.png",
+    "width": 1080,
+    "height": 1920,
+    "channels": 3,
+    "bytes": 344898
+  }
+]

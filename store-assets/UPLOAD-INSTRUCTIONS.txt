@@ -1,0 +1,33 @@
+CHANNEL ATLAS - GOOGLE PLAY STORE ASSETS
+
+Upload these files in Play Console > Main store listing:
+
+App icon: app-icon-512.png
+512 x 512 pixels, 32-bit RGBA PNG, under 1 MB.
+
+Feature graphic: feature-graphic-1024x500.png
+1024 x 500 pixels, RGB PNG without alpha.
+
+Phone screenshots (upload in this order):
+phone-screenshots/01-explore-1080x1920.png
+phone-screenshots/02-discover-1080x1920.png
+phone-screenshots/03-organize-1080x1920.png
+Each is 1080 x 1920 pixels, RGB PNG without alpha.
+
+Bonus: app-icon-1024.png is the high-resolution app icon.
+It is also copied to assets/channel-atlas-icon.png and configured in app.json.
+The new launcher icon will appear in a freshly built Android app.
+
+The phone panels show the actual Channel Atlas React Native Web mobile interface,
+framed for the store listing. Screens were captured in an isolated browser with
+sample local bookmarks/folders using real catalog channels. No real account or
+personal data was used. Native Android fonts/system insets may differ slightly.
+The UI screenshots have not been AI-redrawn. The icon and feature illustration
+were generated, then resized and converted to the required output formats.
+
+Artwork source files and reusable screenshot templates are in store-assets/sources
+in the project. The ZIP contains the final upload images and this file.
+
+Specifications checked against:
+https://support.google.com/googleplay/android-developer/answer/9866151
+https://developer.android.com/distribute/google-play/resources/icon-design-specifications

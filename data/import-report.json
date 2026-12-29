@@ -1,0 +1,1910 @@
+{
+  "stats": {
+    "folders": 498,
+    "channels": 29798,
+    "channelOccurrences": 30513,
+    "unrecognizedLinks": 380
+  },
+  "unrecognizedLinks": [
+    {
+      "channelId": "c_239d0eeee3ad73254100",
+      "label": "Aaj Tak",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_48ad6ba823c1f9dc7299",
+      "label": "IndiaTV",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_2db16e0bbedd9c5ee8d2",
+      "label": "Zee News",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_290cc3e91106baf87b0a",
+      "label": "ABPLIVE",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_20e60283d673ee39a8c7",
+      "label": "DLS News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_37bc66c90c35794d69ee",
+      "label": "News24",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_463c1696ad07a6aa9802",
+      "label": "BBC News Hindi",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_3c782715ae2ab29132cd",
+      "label": "News18 India",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_9b5728969adf86fb2851",
+      "label": "NMF News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_854f128ebff8cdc6ceca",
+      "label": "TV9 Bharatvarsh",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_76f6ac3089cad7703967",
+      "label": "Republic Bharat",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_b7d711607999894c0d4a",
+      "label": "Oneindia Hindi | वनइंड�…",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_b9e6b0862c130cf2a447",
+      "label": "Sab Kuchh Sekho Jano",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_4fe6ccd5a487aab803ab",
+      "label": "News Tak",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_48739b21ebc5beeac2f4",
+      "label": "Tribunnews",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_4eabf5a18b3052619e70",
+      "label": "Gnews",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_726b9920268400309553",
+      "label": "Zee Hindustan",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_321933ef3ee306b2662a",
+      "label": "Headlines India",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_34a1a28f9e76878e3887",
+      "label": "Crime Tak",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_7900b561c1beb572aa94",
+      "label": "The Live Tv",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_6c3b32aecd3122a5fd27",
+      "label": "HJ NEWS",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_33715a4f1f32cffaf730",
+      "label": "Navbharat Times नवभारत…",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_98ef2e79aafdb00edb16",
+      "label": "Aaj Tak HD",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_e3fd9d4b0a6a8b274222",
+      "label": "Good News Today",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_36644369380ba8df1bd9",
+      "label": "Bharat Tak",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_4e594bca9b708dcef468",
+      "label": "VK News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_fa8db25c84f1fd74419d",
+      "label": "Republic World",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_f6f8262058877ebc5606",
+      "label": "ONLINE News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_811bb660f2bd3f041ba1",
+      "label": "Dainik Jagran - दैनिक �…",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_5c1caa48694df7ec8988",
+      "label": "DD News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_017b6dfc31970a53883c",
+      "label": "online news india",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_a1783678d9187a61c445",
+      "label": "My Smart Guide",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_d7df9f6c31b76110df82",
+      "label": "The Wire",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_747a7894bb49c2f9b381",
+      "label": "Amar Ujala",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_218a5d34f048a1e339e5",
+      "label": "KADAK",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_78e6c55485b806c32cee",
+      "label": "Live Hindustan",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_149719a7e3c6c7d78347",
+      "label": "FWF India News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_b72054e587b99b5e978e",
+      "label": "News Times 24",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_dfc42fd38fc23e581bbd",
+      "label": "The Janta Live",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_dd93fc3f8045354f0946",
+      "label": "CAPITAL TV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_a0012580a808dfffcb3d",
+      "label": "IFC knowledge",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_4396fe796414054ad6ed",
+      "label": "Pyara Hindustan",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_8d5bd14a2a0299c8c4c5",
+      "label": "Times Of India",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_ada996b176e29274b402",
+      "label": "First India News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_84b842e6be6a0720420c",
+      "label": "TIMES NOW",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_7735c525f9a01e595c4d",
+      "label": "RJ News Hindi",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_664c22c1efc87a3b2616",
+      "label": "News Now",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_f57442cca9088ba0a8ff",
+      "label": "CLICKNEWS",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_1897f458731b665dfa6b",
+      "label": "The News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_0ff56fd00e901401ad26",
+      "label": "Daily Trending News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_657d80a0286b1ae295fb",
+      "label": "HW News Network",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_59216e6bee12f8c2feeb",
+      "label": "DB Live",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_6b9a5ebc7fe8de5d66b1",
+      "label": "PLC News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_11c3a3a7ef1b2747f19c",
+      "label": "Raza Graphy",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_3aa6dee445a82b99e493",
+      "label": "India News Viral",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_1e01caa4c66a6c496359",
+      "label": "Bindass Khabray",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_dcf82fe72de81b6b5904",
+      "label": "Quint Hindi",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_96e66e02eca0395ee57a",
+      "label": "News Hour India",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_8a16ea09c7bad3dbe865",
+      "label": "Lokmat Hindi",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_f7a341f8221d2961308f",
+      "label": "Bharti People",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_22b6299e149e9a34a482",
+      "label": "Times Express",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_bb7ffed19540814b9c81",
+      "label": "ONLY NEWS NATION",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_3af832e39e2e444ef029",
+      "label": "Satya Hindi सत्य हिन…",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_81d59785981788b5d7a3",
+      "label": "Pal Pal News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_9faa95c96d839c73b245",
+      "label": "National India News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_647ca87998c4d48fdbd0",
+      "label": "VIP KHABAR",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_e7d3bffc03cf95bb4188",
+      "label": "The GaoShahar News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_ab18f5ff05caeaa7e7a0",
+      "label": "The Rajdharma",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_01556a2446228701896a",
+      "label": "Bharat Ek Soch",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_1a26bdbd81404c1b6fea",
+      "label": "Webdunia Hindi",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_d96b1454aae78fdfd8fe",
+      "label": "Only News 24x7",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_05d3f6c5a35fa337909d",
+      "label": "PPM News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_d884f6e729a518992ede",
+      "label": "Instant News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_1b4564d2ab873edfc198",
+      "label": "All In One Awesome Videos",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_8921197110d332e93e9a",
+      "label": "Dharitri Live",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_7458f967cb29ca57b86e",
+      "label": "Service News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_f888ffa58a80cdb4f8dd",
+      "label": "Dhaakad khabar",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_2bad9b9ff84bac166ef0",
+      "label": "Public Reaction Bank",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_42ef3730df76f0dd4595",
+      "label": "AWAAZ INDIA TV",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_5db7785398648f927e6e",
+      "label": "Sach Sabse Tez",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_20ec1bf8d0046fb3681b",
+      "label": "Online Jankari",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_7366ef5340eed95e3f90",
+      "label": "Defensive Offence",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_ee6740f48649adfa35ec",
+      "label": "Jansatta",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_3c8cc5b0d7b144cbe555",
+      "label": "Brut India",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_391d438888d2a7641ce8",
+      "label": "Brut",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_fe21789881f53c421ce9",
+      "label": "Business Today",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_850285b3d561c34eb63f",
+      "label": "News Ganga",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_d36a47ffdb2e902e512e",
+      "label": "TIMES NOW Navbharat",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_fcdcfaaf996de0c9497c",
+      "label": "SK Media",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_ab78d0fe3b9c52411777",
+      "label": "Yojna 4u",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_ec572c7bbc31c063a797",
+      "label": "WiFi Gyan",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_11f504c4cf949bcb946c",
+      "label": "Sudarshan News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_239d0eeee3ad73254100",
+      "label": "Aaj Tak",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_48ad6ba823c1f9dc7299",
+      "label": "IndiaTV",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_2db16e0bbedd9c5ee8d2",
+      "label": "Zee News",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_290cc3e91106baf87b0a",
+      "label": "ABPLIVE",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_20e60283d673ee39a8c7",
+      "label": "DLS News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_3c782715ae2ab29132cd",
+      "label": "News18 India",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_9b5728969adf86fb2851",
+      "label": "NMF News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_854f128ebff8cdc6ceca",
+      "label": "TV9 Bharatvarsh",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_76f6ac3089cad7703967",
+      "label": "Republic Bharat",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_b9e6b0862c130cf2a447",
+      "label": "Sab Kuchh Sekho Jano",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_4fe6ccd5a487aab803ab",
+      "label": "News Tak",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_4eabf5a18b3052619e70",
+      "label": "Gnews",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_726b9920268400309553",
+      "label": "Zee Hindustan",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_321933ef3ee306b2662a",
+      "label": "Headlines India",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_4c88259636785b1450d8",
+      "label": "News Nation",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_6c3b32aecd3122a5fd27",
+      "label": "HJ NEWS",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_33715a4f1f32cffaf730",
+      "label": "Navbharat Times नवभारत…",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_98ef2e79aafdb00edb16",
+      "label": "Aaj Tak HD",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_4e594bca9b708dcef468",
+      "label": "VK News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_fa8db25c84f1fd74419d",
+      "label": "Republic World",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_a1783678d9187a61c445",
+      "label": "My Smart Guide",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_e3e7cf23bbaa4246f5de",
+      "label": "TODAY",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_149719a7e3c6c7d78347",
+      "label": "FWF India News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_dd93fc3f8045354f0946",
+      "label": "CAPITAL TV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_a0012580a808dfffcb3d",
+      "label": "IFC knowledge",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_4396fe796414054ad6ed",
+      "label": "Pyara Hindustan",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_ada996b176e29274b402",
+      "label": "First India News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_84b842e6be6a0720420c",
+      "label": "TIMES NOW",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_7735c525f9a01e595c4d",
+      "label": "RJ News Hindi",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_4947417d6e1c516901ff",
+      "label": "Bihar Tak",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_664c22c1efc87a3b2616",
+      "label": "News Now",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_1897f458731b665dfa6b",
+      "label": "The News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_6b9a5ebc7fe8de5d66b1",
+      "label": "PLC News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_1e01caa4c66a6c496359",
+      "label": "Bindass Khabray",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_96e66e02eca0395ee57a",
+      "label": "News Hour India",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_8a16ea09c7bad3dbe865",
+      "label": "Lokmat Hindi",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_bb7ffed19540814b9c81",
+      "label": "ONLY NEWS NATION",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_e7d3bffc03cf95bb4188",
+      "label": "The GaoShahar News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_ab18f5ff05caeaa7e7a0",
+      "label": "The Rajdharma",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_d96b1454aae78fdfd8fe",
+      "label": "Only News 24x7",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_05d3f6c5a35fa337909d",
+      "label": "PPM News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_1b4564d2ab873edfc198",
+      "label": "All In One Awesome Videos",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_7458f967cb29ca57b86e",
+      "label": "Service News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_7366ef5340eed95e3f90",
+      "label": "Defensive Offence",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_13b7e40aadbba2e798ee",
+      "label": "Capital TV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_e48fedca540695c4914e",
+      "label": "Right Side Broadcasting Network",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_8a3440636cf0be62fae6",
+      "label": "Rebel News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_618ffd13ff097b05deab",
+      "label": "Project Veritas",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_850285b3d561c34eb63f",
+      "label": "News Ganga",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_d36a47ffdb2e902e512e",
+      "label": "TIMES NOW Navbharat",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_ab78d0fe3b9c52411777",
+      "label": "Yojna 4u",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_ec572c7bbc31c063a797",
+      "label": "WiFi Gyan",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_11f504c4cf949bcb946c",
+      "label": "Sudarshan News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_62e656b86537a4fd2f2f",
+      "label": "ABP MAJHA",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_34a1a28f9e76878e3887",
+      "label": "Crime Tak",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_36644369380ba8df1bd9",
+      "label": "Bharat Tak",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_1619ba98642f78411491",
+      "label": "SACH TAK NEWS",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_5c1caa48694df7ec8988",
+      "label": "DD News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_78e6c55485b806c32cee",
+      "label": "Live Hindustan",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_8d5bd14a2a0299c8c4c5",
+      "label": "Times Of India",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_eb5e25cb0895e9878c07",
+      "label": "JTBC News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_0ff56fd00e901401ad26",
+      "label": "Daily Trending News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_f7a341f8221d2961308f",
+      "label": "Bharti People",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_6e23c0f1bad9123d2ff6",
+      "label": "Morning Show",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_d841cf859ba6053cfeb3",
+      "label": "Dally Trending News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_48739b21ebc5beeac2f4",
+      "label": "Tribunnews",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_811bb660f2bd3f041ba1",
+      "label": "Dainik Jagran - दैनिक �…",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_11c3a3a7ef1b2747f19c",
+      "label": "Raza Graphy",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_9c8e28b5b16435a962f5",
+      "label": "India Smart News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_2dd084cf88394be4313d",
+      "label": "hindi tips and trick news",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_57bbb651224b859c5f3b",
+      "label": "Mobile News 24",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_3c8cc5b0d7b144cbe555",
+      "label": "Brut India",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_fe21789881f53c421ce9",
+      "label": "Business Today",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_1d463cf4d1b15fe9d7a9",
+      "label": "GOV News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_37bc66c90c35794d69ee",
+      "label": "News24",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_463c1696ad07a6aa9802",
+      "label": "BBC News Hindi",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_494b4d3c89264985651d",
+      "label": "CNN",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_2baf41cac9cc4faee1ca",
+      "label": "ABC News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_7900b561c1beb572aa94",
+      "label": "The Live Tv",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_e3fd9d4b0a6a8b274222",
+      "label": "Good News Today",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_f6f8262058877ebc5606",
+      "label": "ONLINE News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_0e2a8d0311f64cd5c714",
+      "label": "SPN9NEWS सामाजिक आ…",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_017b6dfc31970a53883c",
+      "label": "online news india",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_747a7894bb49c2f9b381",
+      "label": "Amar Ujala",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_218a5d34f048a1e339e5",
+      "label": "KADAK",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_b72054e587b99b5e978e",
+      "label": "News Times 24",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_9f67e7752d6b9bf9b319",
+      "label": "Ajit Anjum",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_f57442cca9088ba0a8ff",
+      "label": "CLICKNEWS",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_657d80a0286b1ae295fb",
+      "label": "HW News Network",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_59216e6bee12f8c2feeb",
+      "label": "DB Live",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_375facfa322e833183e4",
+      "label": "News18 Lokmat",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_c26631df62ab3d8a6ee9",
+      "label": "BBC News Marathi",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_22b6299e149e9a34a482",
+      "label": "Times Express",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_9c90cc8c8b975ec5e8d4",
+      "label": "Public Meter",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_3af832e39e2e444ef029",
+      "label": "Satya Hindi सत्य हिन…",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_647ca87998c4d48fdbd0",
+      "label": "VIP KHABAR",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_582197338017529ec20c",
+      "label": "LOKMAT",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_01556a2446228701896a",
+      "label": "Bharat Ek Soch",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_0ae174cd3821f08cd1f8",
+      "label": "Mumbai Tak",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_f888ffa58a80cdb4f8dd",
+      "label": "Dhaakad khabar",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_2bad9b9ff84bac166ef0",
+      "label": "Public Reaction Bank",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_d13a3bfee7640424ed2a",
+      "label": "Anas Hashmi Official",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_ec30dca227e048f1f11a",
+      "label": "TNX News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_20ec1bf8d0046fb3681b",
+      "label": "Online Jankari",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_06e0fc9ac11e53176de5",
+      "label": "Bharat Samachar",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_ee6740f48649adfa35ec",
+      "label": "Jansatta",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_c2b235acfe26f8e4fb35",
+      "label": "World Best News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_ab282d96f417274bfe78",
+      "label": "Duniya Tak",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_71decbf6608270f05e15",
+      "label": "TOP News Just4U",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_d7df9f6c31b76110df82",
+      "label": "The Wire",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_dfc42fd38fc23e581bbd",
+      "label": "The Janta Live",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_3aa6dee445a82b99e493",
+      "label": "India News Viral",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_dcf82fe72de81b6b5904",
+      "label": "Quint Hindi",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_81d59785981788b5d7a3",
+      "label": "Pal Pal News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_9faa95c96d839c73b245",
+      "label": "National India News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_d884f6e729a518992ede",
+      "label": "Instant News",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_42ef3730df76f0dd4595",
+      "label": "AWAAZ INDIA TV",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_1dfbb2767349d5183e73",
+      "label": "Q News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_fcdcfaaf996de0c9497c",
+      "label": "SK Media",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_016b38a3ae8bf675e9e6",
+      "label": "newslaundry",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_cec259260c54e30e995d",
+      "label": "Voice News Network",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_e19cb6b6d7f57afed6e4",
+      "label": "Hindustan Times",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_1f72de94b194d9e6887a",
+      "label": "CNN-News18",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_518a29b3cccd1451eb27",
+      "label": "Jair Bolsonaro",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_06a8311b2bc8b664973a",
+      "label": "Ben Shapiro",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_14c253bd07e2b1fa9df3",
+      "label": "Kanhaiya Kumar Fan Club",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_b713eef87c5342f978cb",
+      "label": "Presiden Joko Widodo",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_be3854dfd022dba71a42",
+      "label": "Donald J Trump",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_b310005dd059bbcfd7d7",
+      "label": "Polimer News",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_cbe8d35e94d2fe3ac12b",
+      "label": "PuthiyathalaimuraiTV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_8af126e3159178313891",
+      "label": "SK tv",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_e4a87f7367740be823c2",
+      "label": "Bollywood Samachar",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_62e656b86537a4fd2f2f",
+      "label": "ABP MAJHA",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_840345878ae1faa5ccdb",
+      "label": "TV9 Marathi",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_375facfa322e833183e4",
+      "label": "News18 Lokmat",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_c26631df62ab3d8a6ee9",
+      "label": "BBC News Marathi",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_0ae174cd3821f08cd1f8",
+      "label": "Mumbai Tak",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_9b84ff8c570e6dfb8b90",
+      "label": "Kanak News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_cc3fc98ac2780f0d8ec9",
+      "label": "MBCNEWS",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_c1d1d8037840b1932829",
+      "label": "Kalinga TV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_504faff84d3635e7527a",
+      "label": "Nandighosha TV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_8921197110d332e93e9a",
+      "label": "Dharitri Live",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_65e1c2fbaebc94ba5fac",
+      "label": "News18 Odia",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_754c4a38a7c4af3c14f6",
+      "label": "Prameya News7",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_63b6b4092434356df814",
+      "label": "Thanthi TV",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_e8c2e9df469e39b6157f",
+      "label": "Sun News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_a2a6112ff50a44d205a1",
+      "label": "News7 Tamil",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_2e508e55b7f140a95158",
+      "label": "Sathiyam News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_017590355783640911d6",
+      "label": "NewsGlitz Tamil",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_290b5fe08106cf268da3",
+      "label": "NakkheeranTV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_ecba705187ba54ecdd23",
+      "label": "Vikatan TV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_61dcf56bd455ba3fc987",
+      "label": "News18 Tamil Nadu",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_45cfc71397261b850ad4",
+      "label": "Red Pix 24x7",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_646863498d42eddbe5c1",
+      "label": "IBC Tamil",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_02c45a304ec591cf1c0d",
+      "label": "Tamil Bucket",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_2654d430ba92442932d4",
+      "label": "Aadhan Tamil",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_026499c5ec17e7867bb7",
+      "label": "RS Voice TV",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_3b2f6a988a5f0bd3defa",
+      "label": "Oneindia Tamil | ஒன்இந�…",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_8469c169d828b4e9251e",
+      "label": "News Sense",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_8c07162774dfe41531ff",
+      "label": "Top News - Tamil",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_bc71e182535019972b1c",
+      "label": "BBC News Tamil",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_1c33e38960735c0a21f2",
+      "label": "ABP ANANDA",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_405a6f5249ef634b3902",
+      "label": "News18 Bangla",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_4d37d4472b20867d1f77",
+      "label": "Ruposhi Bangla Tv",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_9e1213e7b026e80b6c7b",
+      "label": "TV24h",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_5a79bb3791becafee858",
+      "label": "Zee 24 Ghanta",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_1bfa99ad49af3426ae67",
+      "label": "TV9 Bangla",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_b7d711607999894c0d4a",
+      "label": "Oneindia Hindi | वनइंड�…",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_1c85b0e796a007129028",
+      "label": "Tv9 Kannada",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_8cd2a9113f494bfdf07c",
+      "label": "Public TV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_a4aa827a300a7f0add16",
+      "label": "TV5 News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_3c3b639e49c615fd7f5a",
+      "label": "Asianet Suvarna News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_11341ce506f91246e816",
+      "label": "NewsFirst Kannada",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_59bd9d2b26398c5d36ab",
+      "label": "TV5 Kannada",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_2456975089f8d7b209e0",
+      "label": "News18 Kannada",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_61ad15e753f45b0b51e3",
+      "label": "Btv News Kannada Ɩ ಬಿಟಿ�…",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_5f07a92169da7500f911",
+      "label": "Kannadathana Tv",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_7a79c71b043640d45dbc",
+      "label": "Dighvijay 24X7 News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_bb609d1ad347c4b77e69",
+      "label": "Masth Magaa",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_1e420f744c2fd9507557",
+      "label": "TV9 Today",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_228ac964baf9b7a728e1",
+      "label": "TV9 Telugu Live",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_4bc880d263c93a5fefbd",
+      "label": "V6 news",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_228ac964baf9b7a728e1",
+      "label": "TV9 Telugu Live",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_39e0e380dac1806c4c09",
+      "label": "NTV Telugu",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_dc2b4e3821d95eeb5af0",
+      "label": "ETV Andhra Pradesh",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_68c18645c7359acd373b",
+      "label": "ABN Telugu",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_023cdf2fe26c7004fa76",
+      "label": "hmtv News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_fc65d372cc27e2fe1226",
+      "label": "YOYO TV Channel",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_e0c7ec40f36746777614",
+      "label": "10TV News Telugu",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_7ace9e5a5f0feea6a352",
+      "label": "Sakshi TV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_0918b6808d0d2e284a05",
+      "label": "Mango News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_8d94c19434e4efed31c4",
+      "label": "NTV News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_c53853785927980cc1f8",
+      "label": "Mana Telugu",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_15e9881cad7f72aa16a3",
+      "label": "Mahaa News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_31b116476c14ef0956b3",
+      "label": "Mirror Tv",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_7a086c1aeb633914984e",
+      "label": "asianetnews",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_5e8faa618ee959f5a39c",
+      "label": "MediaoneTV Live",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_a90c3a3879a79269ed87",
+      "label": "24 News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_8117353e953ef340827e",
+      "label": "MEDI1 TV",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_2b05504a2454c85c5d00",
+      "label": "Mathrubhumi News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_18c5d82f3fe4262ede54",
+      "label": "Marunadan TV",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_cb2ccf08baa28bf667aa",
+      "label": "Marunadan Malayali",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_6807d1e09d19a7dbf27e",
+      "label": "Oneindia Malayalam",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_dbc00fab06799407092b",
+      "label": "Buletin TV3",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_a86ba9d4d69ab89ff814",
+      "label": "Manorama News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_732790e62ca5b39a4d46",
+      "label": "News18 Kerala",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_e469fb3d64622bef548b",
+      "label": "UP Tak",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_50cc36da90d282aa53b5",
+      "label": "News18 UP Uttarakhand",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_06e0fc9ac11e53176de5",
+      "label": "Bharat Samachar",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_70aec8fa2aa5fcc03040",
+      "label": "Zee Uttar Pradesh UttaraKhand",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_c5397f9e87ed88608915",
+      "label": "News State",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_1619ba98642f78411491",
+      "label": "SACH TAK NEWS",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_e56bc26aebe4a8817a19",
+      "label": "News18 Bihar Jharkhand",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_01e920c87c3bf03b65e7",
+      "label": "Live Cities Media Private Limited",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_73042866dc9a05d7300e",
+      "label": "Chetak Haryanvi",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_26384f5d738d137895d2",
+      "label": "Zee Bihar Jharkhand",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_4947417d6e1c516901ff",
+      "label": "Bihar Tak",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_943e22a53fbde807915b",
+      "label": "Bihari news",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_11de742b834a5c1f83c6",
+      "label": "News4Nation",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_105e4d0062711338b7e1",
+      "label": "SBT News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_1c85fc1203d942d3d3bb",
+      "label": "News18 Rajasthan",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_0d7c191682a978bd4e7a",
+      "label": "Rajasthan Patrika",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_0b7a569ac3fe1125b6d5",
+      "label": "Zee Rajasthan",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_236af6676386e6344ed9",
+      "label": "Punjab Kesari TV",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_ec359d6a1967697c90ec",
+      "label": "Daily Post Punjabi",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_104c04af4360f81194a6",
+      "label": "Dainik Savera",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_6cae10b656cad84b45bc",
+      "label": "Punjabi Lok Channel",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_db464ce8ef8175b6e8ae",
+      "label": "Jagbani",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_58a5e7c4a9b0e4691c93",
+      "label": "Punjab Kesari Haryana",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_41859ea8ce5434fb096c",
+      "label": "The Tribune",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_a3b24fd17c1fefcc63f4",
+      "label": "ABP Sanjha",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_598a645b143dba89db52",
+      "label": "D5 Channel Punjabi",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_460072786a37011e465f",
+      "label": "IBC24",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_ea96d54978c2ddd13e6c",
+      "label": "News18 MP Chhattisgarh",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_34135aaf39051d42f956",
+      "label": "News Live",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_298b6d0fc38ec350f73a",
+      "label": "News18 Assam/Northeast",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_8e045d7332aa3d133054",
+      "label": "Pratidin Time",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_45a09926e655c7f1f869",
+      "label": "Prag News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_d023a513def51ea528e3",
+      "label": "DY365",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_277896b2e82b9a8b4daf",
+      "label": "MP Tak",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_24a129e75b567b7dab11",
+      "label": "VTV Gujarati News and Beyond",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_520d1cd64600f846f96f",
+      "label": "ABP Asmita",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_95135511a11cd35d6905",
+      "label": "Sandesh News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_a9afdf8b9a3c10cd312e",
+      "label": "News18 Gujarati",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_eca43dffd96e91f9f5d0",
+      "label": "ETV Telangana",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_1dfbb2767349d5183e73",
+      "label": "Q News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_1e387af5464060da54d3",
+      "label": "News18 Urdu",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_27dbb081eac0c672000c",
+      "label": "Bharatiya Janata Party",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_0fa927663ae16978e44d",
+      "label": "Aam Aadmi Party",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_827e3b75b297985f6b78",
+      "label": "Indian National Congress",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_494b4d3c89264985651d",
+      "label": "CNN",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_2baf41cac9cc4faee1ca",
+      "label": "ABC News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_e6b80d541f3f6516c90b",
+      "label": "Inside Edition",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_ab8a0b04ce92491ce8b1",
+      "label": "NBC News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_e48fedca540695c4914e",
+      "label": "Right Side Broadcasting Network",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_618ffd13ff097b05deab",
+      "label": "Project Veritas",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_6b1afb088fe25e79939a",
+      "label": "VisualPolitik",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_1f72de94b194d9e6887a",
+      "label": "CNN-News18",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_3558bd209e12afff8d89",
+      "label": "CBS Evening News",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_8a3440636cf0be62fae6",
+      "label": "Rebel News",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_ab282d96f417274bfe78",
+      "label": "Duniya Tak",
+      "sourceLink": "http://B-"
+    },
+    {
+      "channelId": "c_c6e3c97d7a51dbd0d8eb",
+      "label": "Thairath Online",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_a9b4877cf32af8c10835",
+      "label": "GMA News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_7c95b620e7575adb2be1",
+      "label": "Geo News",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_c012553ce6dcf3a39f10",
+      "label": "ARY News",
+      "sourceLink": "http://A"
+    },
+    {
+      "channelId": "c_6067024a271fbb4d9192",
+      "label": "AlArabiya العربية",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_2ff5084d2510f5f66b74",
+      "label": "Defence Squad",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_ac25677c3b96743354ae",
+      "label": "Refly Harun",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_cb31289dbb0d38703795",
+      "label": "Alexandre Garcia",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_a252263813a9a9f18c4a",
+      "label": "Punya Prasun Bajpai",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_a6d2547aa735f8b2a7a2",
+      "label": "Geovanne Santos TV",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_696f0c69c10b6640c544",
+      "label": "Matt Walsh",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_419a8fbfcfb8aaf30919",
+      "label": "Brian Tyler Cohen",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_868f307e7a5e5fc13cb2",
+      "label": "Sabir Shakir",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_25a614c82071034b522d",
+      "label": "Brajbhushan Markandey",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_6efc9afa79c542a51916",
+      "label": "David Pakman Show",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_598a34abfa16d4e9c837",
+      "label": "Abhisar Sharma",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_2678679faa6a76c5f6eb",
+      "label": "PIB India",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_946339f69b93f1857c68",
+      "label": "PMO India",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_0be65fefa307ad82367d",
+      "label": "ARTE",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_7e22a8840516468e9517",
+      "label": "FRONTLINE PBS | Official",
+      "sourceLink": "http://B+"
+    },
+    {
+      "channelId": "c_04b78cf542f280edd65d",
+      "label": "Neil Tyson | Moyers and Company",
+      "sourceLink": "https://www.youtube.com/playlist?list=PLdwq24CT-j7gOpb_UOmKdWSN8osuiVmDM"
+    },
+    {
+      "channelId": "c_aa49a421d87b7f00ca2a",
+      "label": "Wired 5 Levels Playlist",
+      "sourceLink": "https://www.youtube.com/playlist?list=PLibNZv5Zd0dyCoQ6f4pdXUFnpAIlKgm3N"
+    },
+    {
+      "channelId": "c_a1c547393223bc0e04d9",
+      "label": "BN INDIA",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_39b500887ebc89a4401f",
+      "label": "Hindi World",
+      "sourceLink": "http://B"
+    },
+    {
+      "channelId": "c_5c69cb0b21414652eb6f",
+      "label": "Teenage Entrepreneur",
+      "sourceLink": "https://www.youtube.com/playlist?list=PLFa0bDwXvBlCsSydCern_HJpsWLhYCYcq"
+    },
+    {
+      "channelId": "c_63e894f148c7f29709e0",
+      "label": "Insider Business",
+      "sourceLink": "http://A-"
+    },
+    {
+      "channelId": "c_11fce0040b466ac6a5c5",
+      "label": "Bloomberg Quicktake: Originals",
+      "sourceLink": "http://B+"
+    }
+  ]
+}

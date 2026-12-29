@@ -1,0 +1,25 @@
+node_modules/
+.expo/
+dist/
+dist-native/
+*.log
+__pycache__/
+artifacts/native-sdk54/
+.env
+.env.local
+.env.*.local
+.signing/
+artifacts/releases/
+# Local test captures, machine paths, diagnostics and release outputs.
+artifacts/
+# Generated upload archives and embedded screenshot render templates.
+store-assets/*.zip
+store-assets/sources/poster-*.html
+# Signing material and local service credentials must never be committed.
+*.jks
+*.keystore
+*.p12
+*.pfx
+credentials.json
+google-services.json
+GoogleService-Info.plist
